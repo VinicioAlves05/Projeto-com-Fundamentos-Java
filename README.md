@@ -1,0 +1,1 @@
+Projeto de registro de trabalhadores com um poderoso repertório de fundamentos Java, tais como lógica de programação, POO (Orientação a objetos), tratamento de herança, tratamento de abordagens, Polimorfismo, Datas, Coleções (List), Fluxo lógico de dados (Stream), Expressões Lambdas, Interfaces (Comparator), etc.
